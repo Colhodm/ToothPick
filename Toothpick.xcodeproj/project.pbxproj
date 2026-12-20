@@ -23,7 +23,6 @@
 		89DDB180214B280E00F4F2E0 /* endpage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DDB17F214B280E00F4F2E0 /* endpage.swift */; };
 		89DDB182214B293A00F4F2E0 /* Endingpage.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 89DDB181214B293A00F4F2E0 /* Endingpage.jpg */; };
 		89E55ED62153635000F9C7BD /* MapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E55ED52153635000F9C7BD /* MapViewController.swift */; };
-		89E55ED7215460A800F9C7BD /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 89DDB153214AD5BA00F4F2E0 /* Info.plist */; };
 		89E55EDB2154C00000F9C7BD /* personthree.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E55EDA2154BFFF00F9C7BD /* personthree.swift */; };
 		89E55EDD2154C2A800F9C7BD /* personfour.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E55EDC2154C2A800F9C7BD /* personfour.swift */; };
 		89E55EDF2154C56C00F9C7BD /* personfive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E55EDE2154C56C00F9C7BD /* personfive.swift */; };
@@ -297,7 +296,6 @@
 			files = (
 				89DDB152214AD5BA00F4F2E0 /* LaunchScreen.storyboard in Resources */,
 				89DDB17E214B231900F4F2E0 /* toothpick.jpg in Resources */,
-				89E55ED7215460A800F9C7BD /* Info.plist in Resources */,
 				89DDB182214B293A00F4F2E0 /* Endingpage.jpg in Resources */,
 				89DDB14F214AD5BA00F4F2E0 /* Assets.xcassets in Resources */,
 				89DDB14D214AD5B800F4F2E0 /* Main.storyboard in Resources */,
