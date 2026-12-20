@@ -3,11 +3,12 @@
 	archiveVersion = 1;
 	classes = {
 	};
-	objectVersion = 50;
+	objectVersion = 56;
 	objects = {
 
 /* Begin PBXBuildFile section */
-		89386D7921648B83004767CB /* ExternalAccessory.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 89386D7821648B83004767CB /* ExternalAccessory.framework */; };
+		54A8EDA0143ABA2001C60281 /* GoogleMobileAds in Frameworks */ = {isa = PBXBuildFile; productRef = CAFF6142E2788E3EEB3738BD /* GoogleMobileAds */; };
+		8386024AF6FEF098F8DFEB9A /* GooglePlaces in Frameworks */ = {isa = PBXBuildFile; productRef = D488BF7E9E4141020A6F4042 /* GooglePlaces */; };
 		89DDB148214AD5B800F4F2E0 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DDB147214AD5B800F4F2E0 /* AppDelegate.swift */; };
 		89DDB14A214AD5B800F4F2E0 /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DDB149214AD5B800F4F2E0 /* ViewController.swift */; };
 		89DDB14D214AD5B800F4F2E0 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 89DDB14B214AD5B800F4F2E0 /* Main.storyboard */; };
@@ -22,11 +23,11 @@
 		89DDB180214B280E00F4F2E0 /* endpage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89DDB17F214B280E00F4F2E0 /* endpage.swift */; };
 		89DDB182214B293A00F4F2E0 /* Endingpage.jpg in Resources */ = {isa = PBXBuildFile; fileRef = 89DDB181214B293A00F4F2E0 /* Endingpage.jpg */; };
 		89E55ED62153635000F9C7BD /* MapViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E55ED52153635000F9C7BD /* MapViewController.swift */; };
-		89E55ED7215460A800F9C7BD /* Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 89DDB153214AD5BA00F4F2E0 /* Info.plist */; };
 		89E55EDB2154C00000F9C7BD /* personthree.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E55EDA2154BFFF00F9C7BD /* personthree.swift */; };
 		89E55EDD2154C2A800F9C7BD /* personfour.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E55EDC2154C2A800F9C7BD /* personfour.swift */; };
 		89E55EDF2154C56C00F9C7BD /* personfive.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E55EDE2154C56C00F9C7BD /* personfive.swift */; };
 		89E55EE12154C6DA00F9C7BD /* personsix.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89E55EE02154C6DA00F9C7BD /* personsix.swift */; };
+		F387C9BB6C4EFBE1B9E0F93E /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = 2F153BACF7D78726C5AB9512 /* GoogleMaps */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -47,9 +48,6 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		570801F2EB2ADF9A07D5BF4B /* Pods-ToothpickTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ToothpickTests.release.xcconfig"; path = "Pods/Target Support Files/Pods-ToothpickTests/Pods-ToothpickTests.release.xcconfig"; sourceTree = "<group>"; };
-		89386D7721648B7A004767CB /* Toothpick.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Toothpick.entitlements; sourceTree = "<group>"; };
-		89386D7821648B83004767CB /* ExternalAccessory.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ExternalAccessory.framework; path = System/Library/Frameworks/ExternalAccessory.framework; sourceTree = SDKROOT; };
 		89DDB144214AD5B800F4F2E0 /* Toothpick.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Toothpick.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		89DDB147214AD5B800F4F2E0 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		89DDB149214AD5B800F4F2E0 /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
@@ -74,11 +72,6 @@
 		89E55EDC2154C2A800F9C7BD /* personfour.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = personfour.swift; sourceTree = "<group>"; };
 		89E55EDE2154C56C00F9C7BD /* personfive.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = personfive.swift; sourceTree = "<group>"; };
 		89E55EE02154C6DA00F9C7BD /* personsix.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = personsix.swift; sourceTree = "<group>"; };
-		996627D229884B09E2958F57 /* Pods-ToothpickUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ToothpickUITests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-ToothpickUITests/Pods-ToothpickUITests.debug.xcconfig"; sourceTree = "<group>"; };
-		9E908C9DBAE24AF661D5EA60 /* Pods-ToothpickUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ToothpickUITests.release.xcconfig"; path = "Pods/Target Support Files/Pods-ToothpickUITests/Pods-ToothpickUITests.release.xcconfig"; sourceTree = "<group>"; };
-		D5F0F07988DBF95FBC6CB182 /* Pods-Toothpick.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Toothpick.debug.xcconfig"; path = "Pods/Target Support Files/Pods-Toothpick/Pods-Toothpick.debug.xcconfig"; sourceTree = "<group>"; };
-		D8E0E33F0DFF4DC40741462A /* Pods-Toothpick.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Toothpick.release.xcconfig"; path = "Pods/Target Support Files/Pods-Toothpick/Pods-Toothpick.release.xcconfig"; sourceTree = "<group>"; };
-		E70FE08D0FC565F7E704C01E /* Pods-ToothpickTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ToothpickTests.debug.xcconfig"; path = "Pods/Target Support Files/Pods-ToothpickTests/Pods-ToothpickTests.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -86,7 +79,9 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				89386D7921648B83004767CB /* ExternalAccessory.framework in Frameworks */,
+				F387C9BB6C4EFBE1B9E0F93E /* GoogleMaps in Frameworks */,
+				8386024AF6FEF098F8DFEB9A /* GooglePlaces in Frameworks */,
+				54A8EDA0143ABA2001C60281 /* GoogleMobileAds in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -114,7 +109,6 @@
 				89DDB15B214AD5BA00F4F2E0 /* ToothpickTests */,
 				89DDB166214AD5BA00F4F2E0 /* ToothpickUITests */,
 				89DDB145214AD5B800F4F2E0 /* Products */,
-				9B158DD8610AFF513BC3713F /* Pods */,
 				8F513BD4B53FBB3408CC14EC /* Frameworks */,
 			);
 			sourceTree = "<group>";
@@ -132,7 +126,6 @@
 		89DDB146214AD5B800F4F2E0 /* Toothpick */ = {
 			isa = PBXGroup;
 			children = (
-				89386D7721648B7A004767CB /* Toothpick.entitlements */,
 				89DDB147214AD5B800F4F2E0 /* AppDelegate.swift */,
 				89DDB149214AD5B800F4F2E0 /* ViewController.swift */,
 				89DDB175214B1ADF00F4F2E0 /* page2.swift */,
@@ -175,22 +168,8 @@
 		8F513BD4B53FBB3408CC14EC /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				89386D7821648B83004767CB /* ExternalAccessory.framework */,
 			);
 			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		9B158DD8610AFF513BC3713F /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				D5F0F07988DBF95FBC6CB182 /* Pods-Toothpick.debug.xcconfig */,
-				D8E0E33F0DFF4DC40741462A /* Pods-Toothpick.release.xcconfig */,
-				E70FE08D0FC565F7E704C01E /* Pods-ToothpickTests.debug.xcconfig */,
-				570801F2EB2ADF9A07D5BF4B /* Pods-ToothpickTests.release.xcconfig */,
-				996627D229884B09E2958F57 /* Pods-ToothpickUITests.debug.xcconfig */,
-				9E908C9DBAE24AF661D5EA60 /* Pods-ToothpickUITests.release.xcconfig */,
-			);
-			name = Pods;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -200,17 +179,20 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 89DDB16C214AD5BA00F4F2E0 /* Build configuration list for PBXNativeTarget "Toothpick" */;
 			buildPhases = (
-				DFC947D75DBB32C238FDD718 /* [CP] Check Pods Manifest.lock */,
 				89DDB140214AD5B800F4F2E0 /* Sources */,
 				89DDB141214AD5B800F4F2E0 /* Frameworks */,
 				89DDB142214AD5B800F4F2E0 /* Resources */,
-				FC6A151236E0BC8F22115D96 /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			name = Toothpick;
+			packageProductDependencies = (
+				2F153BACF7D78726C5AB9512 /* GoogleMaps */,
+				D488BF7E9E4141020A6F4042 /* GooglePlaces */,
+				CAFF6142E2788E3EEB3738BD /* GoogleMobileAds */,
+			);
 			productName = Toothpick;
 			productReference = 89DDB144214AD5B800F4F2E0 /* Toothpick.app */;
 			productType = "com.apple.product-type.application";
@@ -219,7 +201,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 89DDB16F214AD5BA00F4F2E0 /* Build configuration list for PBXNativeTarget "ToothpickTests" */;
 			buildPhases = (
-				6CD44B064D9EF8530B127A49 /* [CP] Check Pods Manifest.lock */,
 				89DDB154214AD5BA00F4F2E0 /* Sources */,
 				89DDB155214AD5BA00F4F2E0 /* Frameworks */,
 				89DDB156214AD5BA00F4F2E0 /* Resources */,
@@ -238,7 +219,6 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 89DDB172214AD5BA00F4F2E0 /* Build configuration list for PBXNativeTarget "ToothpickUITests" */;
 			buildPhases = (
-				576BCD6725D75811AF129E28 /* [CP] Check Pods Manifest.lock */,
 				89DDB15F214AD5BA00F4F2E0 /* Sources */,
 				89DDB160214AD5BA00F4F2E0 /* Frameworks */,
 				89DDB161214AD5BA00F4F2E0 /* Resources */,
@@ -260,7 +240,7 @@
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 0940;
-				LastUpgradeCheck = 0940;
+				LastUpgradeCheck = 1600;
 				ORGANIZATIONNAME = Cheney;
 				TargetAttributes = {
 					89DDB143214AD5B800F4F2E0 = {
@@ -270,7 +250,7 @@
 								enabled = 0;
 							};
 							com.apple.WAC = {
-								enabled = 1;
+								enabled = 0;
 							};
 						};
 					};
@@ -293,6 +273,11 @@
 				Base,
 			);
 			mainGroup = 89DDB13B214AD5B800F4F2E0;
+			packageReferences = (
+				88011413A975DEA314A827FA /* XCRemoteSwiftPackageReference "ios-maps-sdk" */,
+				6CA06941BA9A6F4E87C924AB /* XCRemoteSwiftPackageReference "ios-places-sdk" */,
+				E1778A718CDB18E6D22C5E61 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */,
+			);
 			productRefGroup = 89DDB145214AD5B800F4F2E0 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
@@ -311,7 +296,6 @@
 			files = (
 				89DDB152214AD5BA00F4F2E0 /* LaunchScreen.storyboard in Resources */,
 				89DDB17E214B231900F4F2E0 /* toothpick.jpg in Resources */,
-				89E55ED7215460A800F9C7BD /* Info.plist in Resources */,
 				89DDB182214B293A00F4F2E0 /* Endingpage.jpg in Resources */,
 				89DDB14F214AD5BA00F4F2E0 /* Assets.xcassets in Resources */,
 				89DDB14D214AD5B800F4F2E0 /* Main.storyboard in Resources */,
@@ -333,85 +317,6 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
-
-/* Begin PBXShellScriptBuildPhase section */
-		576BCD6725D75811AF129E28 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ToothpickUITests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		6CD44B064D9EF8530B127A49 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-ToothpickTests-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		DFC947D75DBB32C238FDD718 /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Toothpick-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
-			showEnvVarsInLog = 0;
-		};
-		FC6A151236E0BC8F22115D96 /* [CP] Copy Pods Resources */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputPaths = (
-				"${SRCROOT}/Pods/Target Support Files/Pods-Toothpick/Pods-Toothpick-resources.sh",
-				"${PODS_ROOT}/GoogleMaps/Maps/Frameworks/GoogleMaps.framework/Resources/GoogleMaps.bundle",
-				"${PODS_ROOT}/GooglePlacePicker/Frameworks/GooglePlacePicker.framework/Resources/GooglePlacePicker.bundle",
-				"${PODS_ROOT}/GooglePlaces/Frameworks/GooglePlaces.framework/Resources/GooglePlaces.bundle",
-			);
-			name = "[CP] Copy Pods Resources";
-			outputPaths = (
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/GoogleMaps.bundle",
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/GooglePlacePicker.bundle",
-				"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}/GooglePlaces.bundle",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${SRCROOT}/Pods/Target Support Files/Pods-Toothpick/Pods-Toothpick-resources.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		89DDB140214AD5B800F4F2E0 /* Sources */ = {
@@ -534,7 +439,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = YES;
 				ONLY_ACTIVE_ARCH = YES;
 				SDKROOT = iphoneos;
@@ -588,7 +493,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 11.4;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
@@ -599,10 +504,8 @@
 		};
 		89DDB16D214AD5BA00F4F2E0 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D5F0F07988DBF95FBC6CB182 /* Pods-Toothpick.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = Toothpick/Toothpick.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 2Y8ATGR3J2;
 				INFOPLIST_FILE = Toothpick/Info.plist;
@@ -612,17 +515,15 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "https---github.com-Colhodm-ToothPick.Toothpick";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
 		89DDB16E214AD5BA00F4F2E0 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = D8E0E33F0DFF4DC40741462A /* Pods-Toothpick.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = Toothpick/Toothpick.entitlements;
 				CODE_SIGN_STYLE = Automatic;
 				DEVELOPMENT_TEAM = 2Y8ATGR3J2;
 				INFOPLIST_FILE = Toothpick/Info.plist;
@@ -632,14 +533,13 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "https---github.com-Colhodm-ToothPick.Toothpick";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
 		89DDB170214AD5BA00F4F2E0 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = E70FE08D0FC565F7E704C01E /* Pods-ToothpickTests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -653,7 +553,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "https---github.com-Colhodm-ToothPick.ToothpickTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Toothpick.app/Toothpick";
 			};
@@ -661,7 +561,6 @@
 		};
 		89DDB171214AD5BA00F4F2E0 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 570801F2EB2ADF9A07D5BF4B /* Pods-ToothpickTests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				BUNDLE_LOADER = "$(TEST_HOST)";
@@ -675,7 +574,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "https---github.com-Colhodm-ToothPick.ToothpickTests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Toothpick.app/Toothpick";
 			};
@@ -683,7 +582,6 @@
 		};
 		89DDB173214AD5BA00F4F2E0 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 996627D229884B09E2958F57 /* Pods-ToothpickUITests.debug.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -696,7 +594,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "https---github.com-Colhodm-ToothPick.ToothpickUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Toothpick;
 			};
@@ -704,7 +602,6 @@
 		};
 		89DDB174214AD5BA00F4F2E0 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 9E908C9DBAE24AF661D5EA60 /* Pods-ToothpickUITests.release.xcconfig */;
 			buildSettings = {
 				ALWAYS_EMBED_SWIFT_STANDARD_LIBRARIES = YES;
 				CODE_SIGN_STYLE = Automatic;
@@ -717,7 +614,7 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = "https---github.com-Colhodm-ToothPick.ToothpickUITests";
 				PRODUCT_NAME = "$(TARGET_NAME)";
-				SWIFT_VERSION = 4.0;
+				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = Toothpick;
 			};
@@ -763,6 +660,51 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		6CA06941BA9A6F4E87C924AB /* XCRemoteSwiftPackageReference "ios-places-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-places-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.4.1;
+			};
+		};
+		88011413A975DEA314A827FA /* XCRemoteSwiftPackageReference "ios-maps-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-maps-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.4.0;
+			};
+		};
+		E1778A718CDB18E6D22C5E61 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googleads/swift-package-manager-google-mobile-ads";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 13.13.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		2F153BACF7D78726C5AB9512 /* GoogleMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 88011413A975DEA314A827FA /* XCRemoteSwiftPackageReference "ios-maps-sdk" */;
+			productName = GoogleMaps;
+		};
+		CAFF6142E2788E3EEB3738BD /* GoogleMobileAds */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = E1778A718CDB18E6D22C5E61 /* XCRemoteSwiftPackageReference "swift-package-manager-google-mobile-ads" */;
+			productName = GoogleMobileAds;
+		};
+		D488BF7E9E4141020A6F4042 /* GooglePlaces */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 6CA06941BA9A6F4E87C924AB /* XCRemoteSwiftPackageReference "ios-places-sdk" */;
+			productName = GooglePlaces;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 89DDB13C214AD5B800F4F2E0 /* Project object */;
 }

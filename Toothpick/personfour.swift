@@ -21,7 +21,7 @@ class personfour: UIViewController, UITextFieldDelegate {
     var myArray = [String]()
     var querylen = 4
     var myPlacesSoFar = [GooglePlaces.GMSPlace]()
-    var placeNames = [String : GooglePlaces.GMSPlace]()
+    var placeIDs = [String: String]()
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -70,30 +70,23 @@ class personfour: UIViewController, UITextFieldDelegate {
     }
     func placeAutocomplete() {
         let filter = GMSAutocompleteFilter()
-        filter.type = .establishment
-        placesClient.autocompleteQuery(personFourText.text!, bounds: nil, filter: filter, callback: {(results, error) -> Void in
+        filter.types = [kGMSPlaceTypeEstablishment]
+        let request = GMSAutocompleteRequest(query: personFourText.text ?? "")
+        request.filter = filter
+        placesClient.fetchAutocompleteSuggestions(from: request, callback: { (results, error) in
             if let error = error {
                 print("Autocomplete error \(error)")
                 return
             }
-            if let results = results {
-                // SHOULD FIX THIS SO IT MAKES LESS CALLS TO GOOGLE API SINCE WE"RE THROTTLED
-                self.myArray = [String]()
-                for result in results {
-                    self.myArray.append(result.attributedPrimaryText.string)
-                    self.placesClient.lookUpPlaceID(result.placeID!, callback: { (place, error) -> Void in
-                        if let error = error {
-                            print("lookup place id query error: \(error.localizedDescription)")
-                            return
-                        }
-                        guard let place = place else {
-                            print("No place details for \(result.placeID!)")
-                            return
-                        }
-                        self.placeNames[result.attributedPrimaryText.string] = place
-                    })
-                }
+            guard let results = results else { return }
+            self.myArray = [String]()
+            for result in results {
+                guard let suggestion = result.placeSuggestion else { continue }
+                let name = suggestion.attributedPrimaryText.string
+                self.myArray.append(name)
+                self.placeIDs[name] = suggestion.placeID
             }
+            self.myOptions.reloadData()
         })
     }
     func textFieldShouldReturn(_ textField: UITextField) -> Bool {   //delegate method
@@ -163,21 +156,21 @@ extension personfour: UITableViewDelegate,UITableViewDataSource {
     }
     
     func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
-        let indexPath = tableView.indexPathForSelectedRow
-        
-        let cell = tableView.cellForRow(at: indexPath!)! as UITableViewCell
-        
-        if cell.textLabel?.text?.count == 0{
-            personFourText.text = "Sorry, no matches were found please enter a new query"
-            myOptions.isHidden = true
-            return
-        } else {
-            personFourText.text = cell.textLabel?.text
-            myPlacesSoFar.append(self.placeNames[(cell.textLabel?.text)!]!)
-
-            myOptions.isHidden = true
-            return
-        }
+        let name = myArray[indexPath.row]
+        personFourText.text = name
+        myOptions.isHidden = true
+        guard let placeID = placeIDs[name] else { return }
+        let properties = [GMSPlaceProperty.name, .placeID, .coordinate, .formattedAddress].map { $0.rawValue }
+        let request = GMSFetchPlaceRequest(placeID: placeID, placeProperties: properties, sessionToken: nil)
+        placesClient.fetchPlace(with: request, callback: { (place, error) in
+            if let error = error {
+                print("Fetch place error: \(error.localizedDescription)")
+                return
+            }
+            if let place = place {
+                self.myPlacesSoFar.append(place)
+            }
+        })
     }
     
     
@@ -185,7 +178,7 @@ extension personfour: UITableViewDelegate,UITableViewDataSource {
 
 extension personfour: CLLocationManagerDelegate {
     func locationManager(_ manager: CLLocationManager, didUpdateLocations locations: [CLLocation]) {
-        guard let locValue: CLLocationCoordinate2D = manager.location?.coordinate else { return }
+        guard manager.location != nil else { return }
     }
 }
 

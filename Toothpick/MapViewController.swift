@@ -21,23 +21,15 @@ class MapViewController: UIViewController  {
     var selectedPlace: GooglePlaces.GMSPlace?
     
     @objc func pressButton(_ button: UIButton) {
-        let destinationid = selectedPlace?.placeID
-        let destinationaddy = selectedPlace?.formattedAddress
-        let myfinal = """
-            https://www.google.com/maps/dir/?api=1&
-            """
-        let temp = "destination_place_id=" + destinationid! + "&"
-        let another  =  "destination=" + destinationaddy!
-        let final = (myfinal+temp+another).replacingOccurrences(of: " ", with: "+")
-        let finalfinal = final.replacingOccurrences(of: ",", with: "%2C")
-        if (UIApplication.shared.canOpenURL(URL(string:finalfinal)!)) {
-            print(finalfinal)
-            UIApplication.shared.openURL(URL(string:
-                finalfinal)!)
-        } else {
-            print("Can't use comgooglemaps://");
-        }
-        
+        guard let place = selectedPlace else { return }
+        var components = URLComponents(string: "https://www.google.com/maps/dir/")!
+        components.queryItems = [
+            URLQueryItem(name: "api", value: "1"),
+            URLQueryItem(name: "destination", value: place.formattedAddress ?? place.name),
+            URLQueryItem(name: "destination_place_id", value: place.placeID)
+        ]
+        guard let url = components.url else { return }
+        UIApplication.shared.open(url)
     }
     
     
@@ -46,18 +38,17 @@ class MapViewController: UIViewController  {
         // Think about how to fix map stuff like being able to zoom in
         locationManager.requestWhenInUseAuthorization()
         locationManager.delegate = self
-        let position = selectedPlace?.coordinate
-        let marker = GMSMarker(position: position!)
+        guard let position = selectedPlace?.coordinate else { return }
+        let marker = GMSMarker(position: position)
         marker.title = selectedPlace?.name
         marker.map = mapView
         //Create a path
         let path = GMSMutablePath()
         
         //for each point you need, add it to your path
-        path.add(position!)
-        print(locationManager.location)
-        if locationManager.location != nil{
-            path.add((locationManager.location?.coordinate)!)
+        path.add(position)
+        if let current = locationManager.location {
+            path.add(current.coordinate)
             mapView?.isMyLocationEnabled = true
         }
         //Update your mapView with path
@@ -86,11 +77,13 @@ class MapViewController: UIViewController  {
             guard let location = locations.first else {
                 return
             }
+            guard let position = selectedPlace?.coordinate else {
+                return
+            }
             let path = GMSMutablePath()
-            let position = selectedPlace?.coordinate
             //for each point you need, add it to your path
-            path.add(position!)
-            path.add((locationManager.location?.coordinate)!)
+            path.add(position)
+            path.add(location.coordinate)
             mapView?.isMyLocationEnabled = true
             //Update your mapView with path
             let mapBounds = GMSCoordinateBounds(path: path)
