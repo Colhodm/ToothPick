@@ -10,7 +10,7 @@ import UIKit
 import GoogleMobileAds
 import GooglePlaces
 class landingpage: UIViewController {
-    var bannerView: GADBannerView!
+    var bannerView: BannerView!
     var distance: Int!
     var numPeople: Int!
     var myPlacesSoFar = [GooglePlaces.GMSPlace]()
@@ -18,12 +18,12 @@ class landingpage: UIViewController {
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        bannerView = GADBannerView(adSize: kGADAdSizeBanner)
+        bannerView = BannerView(adSize: AdSizeBanner)
         addBannerViewToView(bannerView)
         bannerView.adUnitID = "ca-app-pub-3940256099942544/2934735716"
         bannerView.rootViewController = self
         print("ON THE ADVERTISEMENT PAGE")
-        bannerView.load(GADRequest())
+        bannerView.load(Request())
 
         // Do any additional setup after loading the view, typically from a nib.
     }
@@ -41,25 +41,13 @@ class landingpage: UIViewController {
         super.didReceiveMemoryWarning()
         // Dispose of any resources that can be recreated.
     }
-    func addBannerViewToView(_ bannerView: GADBannerView) {
+    func addBannerViewToView(_ bannerView: BannerView) {
         bannerView.translatesAutoresizingMaskIntoConstraints = false
         view.addSubview(bannerView)
-        view.addConstraints(
-            [NSLayoutConstraint(item: bannerView,
-                                attribute: .bottom,
-                                relatedBy: .equal,
-                                toItem: bottomLayoutGuide,
-                                attribute: .top,
-                                multiplier: 1,
-                                constant: 0),
-             NSLayoutConstraint(item: bannerView,
-                                attribute: .centerX,
-                                relatedBy: .equal,
-                                toItem: view,
-                                attribute: .centerX,
-                                multiplier: 1,
-                                constant: 0)
-            ])
+        NSLayoutConstraint.activate([
+            bannerView.bottomAnchor.constraint(equalTo: view.safeAreaLayoutGuide.bottomAnchor),
+            bannerView.centerXAnchor.constraint(equalTo: view.centerXAnchor)
+        ])
     }
     
     

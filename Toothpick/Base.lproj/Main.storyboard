@@ -723,7 +723,7 @@
         <scene sceneID="ROf-wW-6Fu">
             <objects>
                 <viewController id="7Fg-Fd-68x" customClass="endpage" customModule="Toothpick" customModuleProvider="target" sceneMemberID="viewController">
-                    <view key="view" contentMode="scaleToFill" id="TO2-Cw-joz" customClass="I">
+                    <view key="view" contentMode="scaleToFill" id="TO2-Cw-joz" >
                         <rect key="frame" x="0.0" y="0.0" width="375" height="667"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>

@@ -30,8 +30,8 @@ class ViewController: UIViewController, UITextFieldDelegate {
     {
         if let vc = segue.destination as? page2
         {
-            vc.numPeople = Int(firstBox.text!)!
-            vc.distance = Int(secondBox.text!)!
+            vc.numPeople = min(max(Int(firstBox.text ?? "") ?? 2, 2), 6)
+            vc.distance = Int(secondBox.text ?? "") ?? 0
             vc.myPlacesSoFar = [GooglePlaces.GMSPlace]()
         }
     }
